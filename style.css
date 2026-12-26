@@ -1,0 +1,7 @@
+// add new features to the CSS file here
+.h1 {
+    font-size: 2em;
+    color: #333;
+    text-align: center;
+    margin-top: 20px;
+}
